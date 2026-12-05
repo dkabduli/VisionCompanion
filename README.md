@@ -6,6 +6,12 @@ VisionCompanion (originally called SeeWalk) is a phone app that describes useful
 
 [Open the app](https://visioncompanion.vercel.app) · [Watch the demo](https://www.youtube.com/watch?v=HKM--zb6ZgE)
 
+<p align="center">
+  <img src="docs/img/phone-walk.jpg" width="240" alt="Walking with VisionCompanion: the camera view shows a stop sign at a crosswalk and the alert card reads Stop sign ahead.">
+  <img src="docs/img/phone-near-me.jpg" width="240" alt="The start screen with setup steps, a Potholes near me button and a Start walk button.">
+  <img src="docs/img/phone-map.jpg" width="240" alt="The hazard map on a phone, with markers along the streets and a Pin here button.">
+</p>
+
 ## Features
 
 - **Spoken street alerts:** Hear about potholes, curbs, steps, doors, construction, crosswalks, and obstacles at head height. A tone indicates direction, and alerts are kept brief to avoid constant narration.
@@ -16,7 +22,22 @@ VisionCompanion (originally called SeeWalk) is a phone app that describes useful
 - **Clear status when something goes wrong:** The app reports connection problems, a blocked camera, or an unclear image rather than implying the way is clear.
 - **Works from the phone:** Add it to the iPhone home screen to launch it full-screen in Safari.
 
+<p align="center">
+  <img src="docs/img/phone-walk-fr.jpg" width="240" alt="The same walk in French: the alert card reads Panneau d'arrêt devant and the buttons read Qu'y a-t-il devant ? and Arrêter.">
+</p>
+<p align="center"><em>The same alert in French.</em></p>
+
+![The hazard map of downtown Ottawa, with coloured markers for potholes, uneven pavement and crossings.](docs/img/hazard-map.jpg)
+
 Alerts are intended as extra information, not a safety guarantee. VisionCompanion does not identify people and does not give instructions to cross.
+
+## How it works
+
+![Signal path: the camera takes a photo, Gemini sees the hazards, the app picks what matters, ElevenLabs turns it into a voice, and the walker hears it in headphones.](docs/img/signal-path-3d.png)
+
+The full request flow, from a street alert to a voice question to the hazard map:
+
+![Sequence diagram of how the phone, the server, Gemini, ElevenLabs and Tiger Data work together.](docs/img/how-it-works.svg)
 
 ## Try it
 
